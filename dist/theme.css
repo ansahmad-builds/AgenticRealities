@@ -98,13 +98,6 @@
 }
 :root[data-theme="light"] .icon-calm::after { border-color: rgba(41,102,84,.38); background: rgba(102,166,143,.16); box-shadow: 0 0 2.5rem rgba(64,133,110,.14); }
 :root[data-theme="light"] .icon-calm span { background: #3b806f; box-shadow: 0 0 1rem rgba(59,128,111,.3); }
-:root[data-theme="light"] .project-card {
-  background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(235,245,241,.45));
-  box-shadow: inset 0 1px #fff, 0 .6rem 2rem rgba(35,66,59,.035);
-}
-:root[data-theme="light"] .project-kairos { --project-accent: #326b81; }
-:root[data-theme="light"] .project-bongaus { --project-accent: #875d26; }
-:root[data-theme="light"] .project-card:hover { background-color: #fff; }
 :root[data-theme="light"] .footer-brand { color: var(--muted); }
 :root[data-theme="light"] .analytics-banner,
 :root[data-theme="light"] .analytics-dialog {

@@ -16,7 +16,7 @@ Pushes to `main` deploy the contents of `dist` through GitHub Pages. The custom 
 
 ## Project websites
 
-The main site links to three independently hosted public information pages:
+Three independently hosted public information pages. The main page does not link to them. They link back to its `#projects` section and share its privacy notice:
 
 - [Sitoa](https://sitoa.agenticrealities.com/) — project memory, decisions, and follow-ups.
 - [Kairos](https://kairos.agenticrealities.com/) — company signals, buyer matching, and conversation preparation.
