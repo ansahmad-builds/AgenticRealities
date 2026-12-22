@@ -158,7 +158,7 @@ async function inspectPageEnding(page) {
 
 async function inspectMainCopy(page) {
   assert.equal(await page.locator(".card-number, .primary-link, .footer-tagline").count(), 0, "Removed numbering, hero button, and footer tagline stay absent");
-  assert.deepEqual(await page.locator(".section-index").allTextContents(), ["Our vision", "Principles", "Projects"]);
+  assert.deepEqual(await page.locator(".section-index").allTextContents(), ["Our vision", "Principles", "Company", "Projects"]);
   assert.deepEqual(await page.locator(".principle-card h3").allTextContents(), ["Grounded in context", "Action with intent", "Clear by design"]);
   assert.equal((await page.locator(".hero .eyebrow").textContent()).trim(), "AI for real workflows");
   assert.match(await page.locator(".hero-intro").innerText(), /Agentic Realities creates AI software/);

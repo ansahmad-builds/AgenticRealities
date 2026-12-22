@@ -443,6 +443,19 @@ h2 span {
   line-height: 1.75;
 }
 
+.statement > .company-contact {
+  margin-top: 1.25rem;
+}
+
+.company-contact a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .principles {
   border-top: 1px solid var(--line-soft);
 }
@@ -662,6 +675,11 @@ footer p {
 footer .footer-copyright {
   justify-self: end;
   text-align: right;
+}
+
+footer .footer-company {
+  grid-column: 1 / -1;
+  text-align: left;
 }
 
 .footer-brand {

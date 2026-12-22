@@ -2,6 +2,6 @@
 window.AR_ANALYTICS_CONFIG = Object.freeze({
   measurementId: "G-RQ2C8DV5F3",
   noticeApproved: true,
-  noticeVersion: "2026-09-29-active",
+  noticeVersion: "2026-12-23-active",
   privacyUrl: "https://agenticrealities.com/privacy/"
 });
