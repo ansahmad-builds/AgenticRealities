@@ -2,11 +2,11 @@
 
 Measurement ID supplied by the owner: `G-RQ2C8DV5F3`.
 
-The owner explicitly approved consent-only activation on all four sites on 29 September 2026, after the completed prospective notice was published and local tests passed. All four `analytics-config.js` files now use `noticeApproved: true`, with version `2026-09-29-active`. This enables the choice interface, not default tracking: no Google tag or cookieless measurement ping loads without affirmative visitor consent.
+The owner explicitly approved consent-only activation on all four sites on 29 September 2026, after the completed prospective notice was published and local tests passed. All four `analytics-config.js` files use `noticeApproved: true`. The version was `2026-09-29-active` until the operator changed to the company, and is now `2026-12-23-active`, so every visitor is asked again. This enables the choice interface, not default tracking: no Google tag or cookieless measurement ping loads without affirmative visitor consent.
 
 ## Owner confirmations — 29 September 2026
 
-- Operator is a personal brand, Agentic Realities, based in Finland; the supplied public operator name is **A. Ahmad**. This records the owner's supplied identity, not an independent verification of a full legal name.
+- Operator since the 23 December 2026 notice is **Agentic Realities Oy, business ID 3676584-9**, Tampere, Finland, as listed in the Finnish trade register. The earlier notice of 29 September 2026 named a personal brand.
 - `privacy@agenticrealities.com` receives messages, as confirmed by the owner.
 - `G-RQ2C8DV5F3` is the correct owner-supplied measurement ID.
 - The owner confirmed completion of the recommended account-settings checklist, then confirmed granular location/device collection and advertising-personalization changes are off. Account settings and legal/transfer terms have not been independently inspected through account access. The screenshot only supported some collection settings; retention/sharing/terms rely on the owner's checklist confirmation.

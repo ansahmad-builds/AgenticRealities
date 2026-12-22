@@ -119,7 +119,7 @@ const version = "consent-regression-v2";
     }
     const privacy = await browser.newPage();
     await privacy.goto("http://127.0.0.1:43120/privacy/", { waitUntil: "networkidle" });
-    assert.ok((await privacy.locator("main").innerText()).includes("A. Ahmad"));
+    assert.ok((await privacy.locator("main").innerText()).includes("Agentic Realities Oy, business ID 3676584-9"));
     assert.ok((await privacy.locator("main").innerText()).includes("privacy@agenticrealities.com"));
     await privacy.addScriptTag({ path: axePath });
     assert.deepEqual(await privacy.evaluate(async () => (await axe.run(document)).violations.map(item => item.id)), []);
